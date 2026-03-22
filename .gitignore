@@ -1,0 +1,25 @@
+# Airflow
+logs/
+plugins/
+__pycache__/
+*.pyc
+*.pyo
+.airflow/
+
+# Environment
+.env
+*.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+postgres_data/
